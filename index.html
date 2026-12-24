@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pitchside Lineup — The Sideline App for Gaelic Games Coaches</title>
-    <meta name="description" content="Build your lineup, track match stats, and share with your team. Built for Gaelic football, hurling, and camogie coaches.">
+    <title>Pitchside Lineup: The Sideline App for Gaelic Games Coaches</title>
+    <meta name="description" content="Lineups, live match stats, animated drills, training plans and fitness tests. Built for Gaelic football, hurling, camogie and ladies football coaches.">
     <link rel="canonical" href="https://pitchsidelineup.com/">
     <meta name="theme-color" content="#0d2230">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -15,8 +15,8 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Pitchside Lineup">
-    <meta property="og:title" content="Pitchside Lineup — The Sideline App for Gaelic Games Coaches">
-    <meta property="og:description" content="Build your lineup, track live scores and stats, and share with your team. Built for Gaelic football, hurling, and camogie coaches.">
+    <meta property="og:title" content="Pitchside Lineup: The Sideline App for Gaelic Games Coaches">
+    <meta property="og:description" content="Lineups, live match stats, animated drills, training plans and fitness tests. Built for Gaelic football, hurling, camogie and ladies football coaches.">
     <meta property="og:url" content="https://pitchsidelineup.com/">
     <meta property="og:image" content="https://pitchsidelineup.com/og-image.png">
     <meta property="og:image:width" content="1200">
@@ -25,8 +25,8 @@
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Pitchside Lineup — The Sideline App for Gaelic Games Coaches">
-    <meta name="twitter:description" content="Build your lineup, track live scores and stats, and share with your team. Built for Gaelic football, hurling, and camogie coaches.">
+    <meta name="twitter:title" content="Pitchside Lineup: The Sideline App for Gaelic Games Coaches">
+    <meta name="twitter:description" content="Lineups, live match stats, animated drills, training plans and fitness tests. Built for Gaelic football, hurling, camogie and ladies football coaches.">
     <meta name="twitter:image" content="https://pitchsidelineup.com/og-image.png">
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -316,10 +316,8 @@
 
         .shots-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-            max-width: 760px;
-            margin: 0 auto;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.25rem;
         }
 
         .shot {
@@ -414,6 +412,84 @@
             color: var(--accent-light);
             border-color: var(--accent-light);
         }
+
+        /* VIDEOS */
+        .section-title {
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(1.6rem, 4vw, 2.4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title span { color: var(--accent); }
+
+        .videos { padding: 4rem 0 2rem; text-align: center; }
+        .videos .section-title { margin-bottom: 0.75rem; }
+        .videos-sub { color: var(--grey); margin-bottom: 2.5rem; }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 2rem 1.5rem;
+            text-align: left;
+        }
+
+        .video-frame {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.08);
+            background: linear-gradient(145deg, rgba(35,135,104,0.45), rgba(35,135,104,0.1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .video-num {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            opacity: 0.35;
+        }
+
+        .video-soon {
+            position: absolute;
+            right: 0.6rem;
+            bottom: 0.5rem;
+            font-size: 0.75rem;
+            color: var(--white);
+        }
+
+        .video-play {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            border: 0;
+            padding: 0;
+            background: none;
+            cursor: pointer;
+        }
+
+        .video-play img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .video-play:hover .play-badge, .video-play:focus-visible .play-badge { background: var(--accent); }
+        .video-play .play-badge { top: auto; left: 6%; bottom: 5%; transform: none; width: 38px; height: 38px; font-size: 0.95rem; }
+        .video-play:focus-visible { outline: 3px solid var(--white); outline-offset: -3px; }
+        .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+        .video h3 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin: 0.85rem 0 0.25rem;
+        }
+
+        .video p { font-size: 0.9rem; color: var(--grey); line-height: 1.5; }
 
         /* DIVIDER */
         .divider {
@@ -540,6 +616,7 @@
             .sports-list span { font-size: 1.1rem; }
             .footer-content { flex-direction: column; align-items: center; text-align: center; }
             .footer-links { flex-direction: column; gap: 0.75rem; align-items: center; }
+            .video-num { font-size: 2rem; }
             .shots-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; max-width: 380px; }
         }
     </style>
@@ -558,16 +635,18 @@
         <nav>
             <a href="/" class="nav-brand">Pitchside <span>Lineup</span></a>
             <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#videos">Videos</a>
                 <a href="mailto:pitchsidelineup@gmail.com">Support</a>
                 <a href="privacy.html">Privacy</a>
             </div>
         </nav>
 
         <section class="hero">
-            <img src="banner.jpg" alt="Pitchside Lineup — Team Management, Match Prep, Tactics, Performance" class="hero-banner">
+            <img src="banner.jpg" alt="Pitchside Lineup: Team Management, Match Prep, Tactics, Performance" class="hero-banner">
             <p class="hero-sub">
-                Build your lineup, track live scores and stats, and share to WhatsApp or X — all from your phone, no internet needed.
-                Built for coaches who want to spend less time on clipboards and more time on the pitch.
+                Pick your team, run the match, plan training and keep every player's stats for the season, all on your phone.
+                One price. No subscription, no account, and no signal needed at the pitch.
             </p>
             <div class="hero-cta">
                 <!-- App Store -->
@@ -626,77 +705,170 @@
                         </g>
                     </svg>
                 </a>
-
-                <!-- Amazon Appstore -->
-                <a href="https://www.amazon.com/dp/B0GSXPY2ZY" class="store-badge">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135 40">
-                        <rect width="135" height="40" rx="5" fill="#000"/>
-                        <!-- Amazon smile arrow -->
-                        <g transform="translate(7,8)">
-                            <text x="0" y="11" font-family="'Helvetica Neue',Arial,sans-serif" font-size="8.5" font-weight="700" fill="#FF9900" letter-spacing="-0.02em">amazon</text>
-                            <!-- Smile underline -->
-                            <path d="M1 14 Q12 19 23 14" stroke="#FF9900" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-                            <!-- Arrow tip -->
-                            <path d="M21 12 L23 14 L20 15" stroke="#FF9900" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-                        </g>
-                        <g fill="#fff">
-                            <text x="38" y="13" font-family="'Helvetica Neue',Arial,sans-serif" font-size="7" fill="#aaa" letter-spacing="0.05em">Available at</text>
-                            <text x="38" y="28" font-family="'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#fff">Appstore</text>
-                        </g>
-                    </svg>
-                </a>
             </div>
         </section>
 
         <div class="divider"></div>
 
-        <section class="screenshots">
+        <section class="features" id="features">
+            <h2 class="section-title">Everything Your <span>Team Needs</span></h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Pick your team</h3>
+                    <p>From 15 a side down to 5 a side, on a proper GAA pitch. Share the team sheet as an image.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Run the match</h3>
+                    <p>Clock, scores, subs, cards and stats as the game goes on, with shot maps and your own custom stats.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Share at full time</h3>
+                    <p>Score card, scorers, Player of the Match, team poster and a written match report.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Tactics and drills</h3>
+                    <p>Draw and animate your own plays. Over 120 drills and skill games for football, over 85 for hurling and camogie.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Plan training</h3>
+                    <p>Let the app build a session, take the register and make balanced teams.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Test fitness</h3>
+                    <p>47 tests with a stopwatch, squad rankings, personal bests and county standards.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Follow the season</h3>
+                    <p>A fixtures calendar and season stats for the team and every player.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Your club</h3>
+                    <p>Kit colours for over 2,000 clubs, your crest, and up to 50 teams.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Private and offline</h3>
+                    <p>Everything stays on your phone unless you share it. Back it all up to one file.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="screenshots" id="screenshots">
             <h2>See It <span>In Action</span></h2>
             <div class="shots-grid">
                 <div class="shot">
                     <div class="shot-thumb">
-                        <img src="screenshot-1.png" alt="Match Ready home screen" loading="lazy">
-                        <span class="play-badge">▶</span>
+                        <img src="shots/01_team.jpg" alt="Everything your team needs" width="540" height="960" loading="lazy">
                     </div>
-                    <p>Match Ready</p>
-                </div>
-                <div class="shot">
-                    <a class="shot-thumb" href="https://youtu.be/FXSkv_rB1aA" target="_blank" rel="noopener">
-                        <img src="screenshot-team.png" alt="Team Management" loading="lazy">
-                        <span class="play-badge">▶</span>
-                    </a>
-                    <p>Team Management</p>
                 </div>
                 <div class="shot">
                     <div class="shot-thumb">
-                        <img src="screenshot-lineup.png" alt="Lineup Builder" loading="lazy">
-                        <span class="play-badge">▶</span>
+                        <img src="shots/02_matchday.jpg" alt="Every score, live" width="540" height="960" loading="lazy">
                     </div>
-                    <p>Lineup Builder</p>
                 </div>
                 <div class="shot">
                     <div class="shot-thumb">
-                        <img src="screenshot-3.png" alt="Match day stats" loading="lazy">
-                        <span class="play-badge">▶</span>
+                        <img src="shots/03_fulltime.jpg" alt="Ready to share at full time" width="540" height="960" loading="lazy">
                     </div>
-                    <p>Match Day</p>
-                </div>
-                <div class="shot">
-                    <a class="shot-thumb" href="https://youtu.be/aneZgcHLrSM" target="_blank" rel="noopener">
-                        <img src="screenshot-2.png" alt="Tactics Board with a play" loading="lazy">
-                        <span class="play-badge">▶</span>
-                    </a>
-                    <p>Tactics Board</p>
                 </div>
                 <div class="shot">
                     <div class="shot-thumb">
-                        <img src="screenshot-badges.png" alt="Badge Library" loading="lazy">
-                        <span class="play-badge">▶</span>
+                        <img src="shots/04_drills.jpg" alt="Animated drills" width="540" height="960" loading="lazy">
                     </div>
-                    <p>Customise It Your Way</p>
+                </div>
+                <div class="shot">
+                    <div class="shot-thumb">
+                        <img src="shots/05_training.jpg" alt="Training, planned for you" width="540" height="960" loading="lazy">
+                    </div>
+                </div>
+                <div class="shot">
+                    <div class="shot-thumb">
+                        <img src="shots/06_fitness.jpg" alt="Fitness testing built in" width="540" height="960" loading="lazy">
+                    </div>
+                </div>
+                <div class="shot">
+                    <div class="shot-thumb">
+                        <img src="shots/07_season.jpg" alt="Your whole season in one place" width="540" height="960" loading="lazy">
+                    </div>
+                </div>
+                <div class="shot">
+                    <div class="shot-thumb">
+                        <img src="shots/08_colours.jpg" alt="Your club's colours" width="540" height="960" loading="lazy">
+                    </div>
                 </div>
             </div>
-            <p class="demo-note">Video walkthroughs coming soon — see them on <a href="https://www.youtube.com/channel/UCkFAwhlO3Jrg45sPHIZPSSw" target="_blank" rel="noopener">our YouTube channel</a>.</p>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="videos" id="videos">
+            <h2 class="section-title">How It <span>Works</span></h2>
+            <p class="videos-sub">Short videos, one for each part of the app.</p>
+            <!-- To add a video, put its YouTube id in data-yt: for https://youtu.be/ABC123 that is ABC123. Empty shows Coming soon. -->
+            <div class="videos-grid">
+                <div class="video" data-yt="2pRN11xzi6Y">
+                    <div class="video-frame"><span class="video-num">1</span></div>
+                    <h3>Set up your team</h3>
+                    <p>Pick your club, kit colours and crest.</p>
+                </div>
+                <div class="video" data-yt="kynBLLD78U4">
+                    <div class="video-frame"><span class="video-num">2</span></div>
+                    <h3>Your squad</h3>
+                    <p>Add players by typing, pasting or scanning a team sheet.</p>
+                </div>
+                <div class="video" data-yt="0Y5GWfV1tIk">
+                    <div class="video-frame"><span class="video-num">3</span></div>
+                    <h3>Lineup Builder</h3>
+                    <p>Place your team, save it and get Match Ready.</p>
+                </div>
+                <div class="video" data-yt="hBMqcYKQ5Iw">
+                    <div class="video-frame"><span class="video-num">4</span></div>
+                    <h3>Fixtures</h3>
+                    <p>Add fixtures and start a match from one.</p>
+                </div>
+                <div class="video" data-yt="QB06pDcub4M">
+                    <div class="video-frame"><span class="video-num">5</span></div>
+                    <h3>Match Day</h3>
+                    <p>The clock, scores, subs, cards and live stats.</p>
+                </div>
+                <div class="video" data-yt="6d00xq0pjds">
+                    <div class="video-frame"><span class="video-num">6</span></div>
+                    <h3>Full Time</h3>
+                    <p>Share the result, Player of the Match and the report.</p>
+                </div>
+                <div class="video" data-yt="KYSeZr02DOU">
+                    <div class="video-frame"><span class="video-num">7</span></div>
+                    <h3>Quick Match</h3>
+                    <p>Score a game for two teams with no setup.</p>
+                </div>
+                <div class="video" data-yt="VF8LiaJKg5s">
+                    <div class="video-frame"><span class="video-num">8</span></div>
+                    <h3>Tactics Board</h3>
+                    <p>Draw a play, animate it and share it as a video.</p>
+                </div>
+                <div class="video" data-yt="HerF7PRroO4">
+                    <div class="video-frame"><span class="video-num">9</span></div>
+                    <h3>Training</h3>
+                    <p>Build a session, take the register and pick teams.</p>
+                </div>
+                <div class="video" data-yt="BgG4hrMxe5M">
+                    <div class="video-frame"><span class="video-num">10</span></div>
+                    <h3>Fitness tests</h3>
+                    <p>Time a test, rank the squad and compare with county standards.</p>
+                </div>
+                <div class="video" data-yt="">
+                    <div class="video-frame"><span class="video-num">11</span></div>
+                    <h3>Season Stats</h3>
+                    <p>Totals, rankings and game time for every player.</p>
+                </div>
+                <div class="video" data-yt="">
+                    <div class="video-frame"><span class="video-num">12</span></div>
+                    <h3>Customise it your way</h3>
+                    <p>Make the app fit how your team plays.</p>
+                </div>
+            </div>
+            <p class="demo-note">More on <a href="https://www.youtube.com/channel/UCkFAwhlO3Jrg45sPHIZPSSw" target="_blank" rel="noopener">our YouTube channel</a>.</p>
         </section>
 
         <div class="divider"></div>
@@ -726,5 +898,33 @@
         </footer>
 
     </div>
+    <script>
+        // The video loads from YouTube only when someone presses play.
+        document.querySelectorAll('.video').forEach(function (v) {
+            var id = v.dataset.yt, frame = v.querySelector('.video-frame'), title = v.querySelector('h3').textContent, num = v.querySelector('.video-num').textContent.padStart(2, '0');
+            if (!id) {
+                var soon = document.createElement('span');
+                soon.className = 'video-soon';
+                soon.textContent = 'Coming soon';
+                frame.appendChild(soon);
+                return;
+            }
+            var b = document.createElement('button');
+            b.className = 'video-play';
+            b.type = 'button';
+            b.setAttribute('aria-label', 'Play video: ' + title);
+            b.innerHTML = '<img alt="" loading="lazy" src="video-thumbs/' + num + '.jpg"><span class="play-badge">\u25B6</span>';
+            b.onclick = function () {
+                var f = document.createElement('iframe');
+                f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+                f.title = title;
+                f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                f.referrerPolicy = 'strict-origin-when-cross-origin';
+                f.allowFullscreen = true;
+                frame.replaceChildren(f);
+            };
+            frame.appendChild(b);
+        });
+    </script>
 </body>
 </html>
