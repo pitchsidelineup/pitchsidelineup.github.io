@@ -108,7 +108,7 @@
 
         /* HERO */
         .hero {
-            padding: 3rem 0 4rem;
+            padding: 2rem 0 1rem;
             text-align: center;
         }
 
@@ -299,7 +299,7 @@
 
         /* SCREENSHOTS */
         .screenshots {
-            padding: 4rem 0 2rem;
+            padding: 2rem 0;
             text-align: center;
         }
 
@@ -610,14 +610,14 @@
 
         /* MOBILE */
         @media (max-width: 640px) {
-            .hero { padding: 4rem 0 3rem; }
+            .hero { padding: 1.5rem 0 1rem; }
             .nav-links { display: none; }
             .sports-list { gap: 1.5rem; }
             .sports-list span { font-size: 1.1rem; }
             .footer-content { flex-direction: column; align-items: center; text-align: center; }
             .footer-links { flex-direction: column; gap: 0.75rem; align-items: center; }
             .video-num { font-size: 2rem; }
-            .shots-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; max-width: 380px; }
+            .shots-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; max-width: 380px; margin-left: auto; margin-right: auto; }
         }
     </style>
     <!-- Google tag (gtag.js) -->
@@ -635,6 +635,7 @@
         <nav>
             <a href="/" class="nav-brand">Pitchside <span>Lineup</span></a>
             <div class="nav-links">
+                <a href="#screenshots">Screenshots</a>
                 <a href="#features">Features</a>
                 <a href="#videos">Videos</a>
                 <a href="mailto:pitchsidelineup@gmail.com">Support</a>
@@ -708,52 +709,6 @@
             </div>
         </section>
 
-        <div class="divider"></div>
-
-        <section class="features" id="features">
-            <h2 class="section-title">Everything Your <span>Team Needs</span></h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <h3>Pick your team</h3>
-                    <p>From 15 a side down to 5 a side, on a proper GAA pitch. Share the team sheet as an image.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Run the match</h3>
-                    <p>Clock, scores, subs, cards and stats as the game goes on, with shot maps and your own custom stats.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Share at full time</h3>
-                    <p>Score card, scorers, Player of the Match, team poster and a written match report.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Tactics and drills</h3>
-                    <p>Draw and animate your own plays. Over 120 drills and skill games for football, over 85 for hurling and camogie.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Plan training</h3>
-                    <p>Let the app build a session, take the register and make balanced teams.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Test fitness</h3>
-                    <p>47 tests with a stopwatch, squad rankings, personal bests and county standards.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Follow the season</h3>
-                    <p>A fixtures calendar and season stats for the team and every player.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Your club</h3>
-                    <p>Kit colours for over 2,000 clubs, your crest, and up to 50 teams.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Private and offline</h3>
-                    <p>Everything stays on your phone unless you share it. Back it all up to one file.</p>
-                </div>
-            </div>
-        </section>
-
-        <div class="divider"></div>
-
         <section class="screenshots" id="screenshots">
             <h2>See It <span>In Action</span></h2>
             <div class="shots-grid">
@@ -796,6 +751,50 @@
                     <div class="shot-thumb">
                         <img src="shots/08_colours.jpg" alt="Your club's colours" width="540" height="960" loading="lazy">
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="features" id="features">
+            <h2 class="section-title">Everything Your <span>Team Needs</span></h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Pick your team</h3>
+                    <p>From 15 a side down to 5 a side, on a proper GAA pitch. Share the team sheet as an image.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Run the match</h3>
+                    <p>Clock, scores, subs, cards and stats as the game goes on, with shot maps and your own custom stats.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Share at full time</h3>
+                    <p>Score card, scorers, Player of the Match, team poster and a written match report.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Tactics and drills</h3>
+                    <p>Draw and animate your own plays. Over 120 drills and skill games for football, over 85 for hurling and camogie.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Plan training</h3>
+                    <p>Let the app build a session, take the register and make balanced teams.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Test fitness</h3>
+                    <p>47 tests with a stopwatch, squad rankings, personal bests and county standards.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Follow the season</h3>
+                    <p>A fixtures calendar and season stats for the team and every player.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Your club</h3>
+                    <p>Kit colours for over 2,000 clubs, your crest, and up to 50 teams.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Private and offline</h3>
+                    <p>Everything stays on your phone unless you share it. Back it all up to one file.</p>
                 </div>
             </div>
         </section>
